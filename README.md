@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Étudiant en Génie Logiciel et Intelligence Artificielle à l'ENSA de Fès,
+je suis passionné par la
+programmation et les nouvelles technologies. Je suis actuellement à la recherche d'un stage en génie logiciel afin de mettre en pratique mes compétences en développement web et mobile. Motivé, curieux et
+rigoureux, je m'engage à
+approfondir mes connaissances, relever des défis techniques et contribuer activement à des projets innovants au sein de votre entreprise.
